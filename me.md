@@ -1,0 +1,2 @@
+#My ReadMe
+Benim kodlarım
